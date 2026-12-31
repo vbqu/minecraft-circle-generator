@@ -1,8 +1,8 @@
-# RingMason
+# Minecraft Circle Generator · RingMason
 
 **Plan pixel circles and ellipses with row coordinates and exact block counts.**
 
-[Download ZIP](https://github.com/vbqu/RingMason/archive/refs/heads/main.zip) · by [vbqu](https://github.com/vbqu) · [MIT](LICENSE)
+[Download ZIP](https://github.com/vbqu/minecraft-circle-generator/archive/refs/heads/main.zip) · by [vbqu](https://github.com/vbqu) · [MIT](LICENSE)
 
 ![RingMason with the built-in example](preview.png)
 
